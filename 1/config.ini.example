@@ -1,0 +1,40 @@
+# 复制此文件为 config.ini 并填入真实配置
+# cp config.ini.example config.ini
+
+[mysql]
+host = localhost
+port = 3306
+user = root
+password = your_mysql_password
+database = subjects_kg
+
+[redis]
+host = localhost
+port = 6379
+password = your_redis_password
+db = 0
+
+[milvus]
+host = localhost
+port = 19530
+database_name = itcast
+collection_name = edurag_final
+
+[llm]
+model = qwen-plus
+dashscope_api_key = your_dashscope_api_key
+dashscope_base_url = https://dashscope.aliyuncs.com/compatible-mode/v1
+
+[retrieval]
+parent_chunk_size = 1200
+child_chunk_size = 300
+chunk_overlap = 50
+retrieval_k = 5
+candidate_m = 2
+
+[logger]
+log_file = logs/app.log
+
+[app]
+valid_sources = ["ai", "java", "test", "ops", "bigdata"]
+customer_service_phone = 400-000-0000

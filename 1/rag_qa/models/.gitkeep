@@ -1,0 +1,3 @@
+# 模型本地缓存目录（可选）
+# 未下载时程序会自动从 HuggingFace 拉取
+# 预下载: python scripts/download_models.py
